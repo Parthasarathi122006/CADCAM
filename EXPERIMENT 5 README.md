@@ -31,4 +31,5 @@ Thus, the shaft assembly was successfully designed and assembled using CAD softw
 **Drive Link:** [Paste your Google Drive link here]
 
 ## 6. OUTPUT IMAGE
-**Paste the Shaft Assembly output screenshot here.**
+<img width="1600" height="835" alt="6d1a2b72-8cc8-4c27-91fb-ed1b295b1449" src="https://github.com/user-attachments/assets/089a4815-e119-473b-9ef0-10e514d6c155" />
+
