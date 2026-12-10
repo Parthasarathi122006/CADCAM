@@ -31,4 +31,5 @@ Thus, the nozzle surface model was successfully created using surface modelling 
 **Drive Link:** [Paste your Google Drive link here]
 
 ## 6. OUTPUT IMAGE
-**Paste the Nozzle Surface Modelling output screenshot here.**
+<img width="1600" height="831" alt="1f2d0795-1820-40e3-86df-c75e51502ad5" src="https://github.com/user-attachments/assets/5a213ba2-cc71-402c-836d-d4816aa5c35a" />
+
