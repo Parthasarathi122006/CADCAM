@@ -34,4 +34,5 @@ Thus, the simply supported beam simulation was successfully performed, and the d
 **Drive Link:** 
 
 ## 6. OUTPUT IMAGE
-**Paste the Simply Supported Beam Simulation output screenshot here.**
+<img width="1600" height="798" alt="image" src="https://github.com/user-attachments/assets/b3d5d46b-4dcc-4477-b3cf-023be406ed46" />
+
