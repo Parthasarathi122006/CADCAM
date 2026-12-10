@@ -27,6 +27,7 @@ Thus, the 3D shaft model was successfully created using the Shaft (Revolution) m
 ## 5. GITHUB / GOOGLE DRIVE LINK
 **Drive Link:**
 
-## 6. OUTPUT IMAGE<img width="1600" height="825" alt="45908817-592d-4c62-9544-fa5072a8250a" src="https://github.com/user-attachments/assets/bffac33e-f731-4606-93cb-852aa55e1cb9" />
+## 6. OUTPUT IMAGE<img width="1600" height="825" alt="image" src="https://github.com/user-attachments/assets/1e2357ba-884d-4e43-9942-7148c6bb5188" />
+
 
 
