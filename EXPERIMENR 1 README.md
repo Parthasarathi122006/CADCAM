@@ -25,5 +25,5 @@ Thus, the 3D solid model was successfully created using the Pad Modelling featur
 ## 5. GITHUB / GOOGLE DRIVE LINK
 **Drive Link:** 
 
-## 6. OUTPUT IMAGE
-**Paste the Pad Modelling output screenshot here.**
+## 6. OUTPUT IMAGE <img width="1600" height="831" alt="80618c0b-50aa-4cff-b8f8-76e37a217c1a" src="https://github.com/user-attachments/assets/7e6e6fcc-78a0-427d-be64-cb179f0d8d4b" />
+
