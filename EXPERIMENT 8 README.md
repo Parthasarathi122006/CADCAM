@@ -31,4 +31,5 @@ Thus, the 3D drill model was successfully created using CAD modelling features.
 **Drive Link:** 
 
 ## 6. OUTPUT IMAGE
-**Paste the Drill Modelling output screenshot here.**
+<img width="1600" height="831" alt="3bcfc590-7558-4ea1-b48e-136ff2efb36b" src="https://github.com/user-attachments/assets/999ee2b3-c397-462e-8608-d12c8494be73" />
+
