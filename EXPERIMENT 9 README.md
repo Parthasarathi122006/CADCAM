@@ -33,4 +33,5 @@ Thus, the cantilever beam simulation was successfully performed, and the deforma
 **Drive Link:** 
 
 ## 6. OUTPUT IMAGE
-**Paste the Cantilever Beam Simulation output screenshot here.**
+<img width="1600" height="835" alt="image" src="https://github.com/user-attachments/assets/1a07b60b-940c-4f24-9542-105955405cb9" />
+
