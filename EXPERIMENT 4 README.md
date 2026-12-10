@@ -30,4 +30,4 @@ Thus, the Geneva Wheel mechanism was successfully designed and assembled using C
 ## 5. GITHUB / GOOGLE DRIVE LINK
 **Drive Link:**
 
-## 6. OUTPUT IMAGE<img width="1600" height="831" alt="3378616a-43bf-49be-b6a4-aaf4552483f1" src="https://github.com/user-attachments/assets/39c5de54-4996-4ce9-9302-5d2a16fb2275" />
+## 6. OUTPUT IMAGE<img width="1600" height="844" alt="image" src="https://github.com/user-attachments/assets/ac8c5ba2-f5d0-448b-8eeb-e94b307acfdb" />
