@@ -29,4 +29,5 @@ Thus, the 3D model was successfully created using the Sweep Modelling feature.
 **Drive Link:** 
 
 ## 6. OUTPUT IMAGE
-**Paste the Sweep Modelling output screenshot here.**
+<img width="1600" height="825" alt="46f6750d-8db0-4efb-8151-bca59553cd53" src="https://github.com/user-attachments/assets/e0a5a51b-5a02-41bc-925f-c67e95b2c79c" />
+
