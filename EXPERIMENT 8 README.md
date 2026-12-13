@@ -28,8 +28,9 @@ To create a 3D drill model using CAD software by applying sketching, extrusion, 
 Thus, the 3D drill model was successfully created using CAD modelling features.
 
 ## 5. GITHUB / GOOGLE DRIVE LINK
-**Drive Link:** 
+**Drive Link:** https://drive.google.com/file/d/1uKRAHkp-RLtZ-tzVbRf8kagNHn9Sux1e/view?usp=sharing
 
 ## 6. OUTPUT IMAGE
-<img width="1600" height="831" alt="3bcfc590-7558-4ea1-b48e-136ff2efb36b" src="https://github.com/user-attachments/assets/999ee2b3-c397-462e-8608-d12c8494be73" />
+<img width="1600" height="899" alt="WhatsApp Image 2026-12-13 at 1 15 00 PM (1)" src="https://github.com/user-attachments/assets/f7000b35-fe23-414f-9acc-995e8f74ea81" />
+
 
