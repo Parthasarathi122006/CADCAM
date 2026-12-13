@@ -28,6 +28,6 @@ To design and assemble a Geneva Wheel mechanism using CAD software to demonstrat
 Thus, the Geneva Wheel mechanism was successfully designed and assembled using CAD software, demonstrating intermittent rotary motion.
 
 ## 5. GITHUB / GOOGLE DRIVE LINK
-**Drive Link:**
+**Drive Link:**https://drive.google.com/file/d/1QxggWJkbkUTUd2kKHdAbck06hmMQYHd9/view?usp=sharing
 
 ## 6. OUTPUT IMAGE<img width="1600" height="844" alt="image" src="https://github.com/user-attachments/assets/ac8c5ba2-f5d0-448b-8eeb-e94b307acfdb" />
