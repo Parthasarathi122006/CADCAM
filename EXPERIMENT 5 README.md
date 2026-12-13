@@ -28,9 +28,9 @@ To design and assemble different shaft components using CAD software by applying
 Thus, the shaft assembly was successfully designed and assembled using CAD software with the required constraints.
 
 ## 5. GITHUB / GOOGLE DRIVE LINK
-**Drive Link:** 
+**Drive Link:** https://drive.google.com/file/d/14ZHi2Sr1YRrFLN-Lohtec80MT2jIBeio/view?usp=sharing
 
 ## 6. OUTPUT IMAGE
-<img width="1600" height="831" alt="image" src="https://github.com/user-attachments/assets/b9ec2004-f64c-46cf-8f3d-3aaa9e0feb02" />
+<img width="1600" height="899" alt="WhatsApp Image 2026-12-13 at 1 14 59 PM (2)" src="https://github.com/user-attachments/assets/b10bbab3-9016-4251-a598-b7825b4e30c0" />
 
 
