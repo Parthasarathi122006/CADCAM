@@ -25,7 +25,7 @@ To create a 3D solid model using the Pad Modelling feature in CAD software by sk
 Thus, the 3D solid model was successfully created using the Pad Modelling feature.
 
 ## 5. GITHUB / GOOGLE DRIVE LINK
-**Drive Link:** 
+**Drive Link:** https://drive.google.com/file/d/1znXAdLlthRb54R4EPuK36PVS87_HWAyc/view?usp=sharing
 
-## 6. OUTPUT IMAGE <img width="1600" height="831" alt="80618c0b-50aa-4cff-b8f8-76e37a217c1a" src="https://github.com/user-attachments/assets/7e6e6fcc-78a0-427d-be64-cb179f0d8d4b" />
+## 6. OUTPUT IMAGE <img width="1600" height="899" alt="WhatsApp Image 2026-12-13 at 1 14 58 PM" src="https://github.com/user-attachments/assets/543705ec-0df4-4672-a353-4d0a87d0a72f" />
 
