@@ -28,8 +28,8 @@ To create a 3D wheel model using surface modelling techniques in CAD software by
 Thus, the wheel surface model was successfully created using surface modelling techniques in CAD software.
 
 ## 5. GITHUB / GOOGLE DRIVE LINK
-**Drive Link:**
+**Drive Link:**https://drive.google.com/file/d/1ywY0HXQcQzkVGnm-wrXWLln7JAjD6ZAt/view?usp=sharing
 
 ## 6. OUTPUT IMAGE
-<img width="1600" height="825" alt="45e37139-a9c8-40d1-8675-c31ac5a21e8a" src="https://github.com/user-attachments/assets/8b077e72-ee9b-460d-97a9-9c5d27734962" />
+<img width="1600" height="899" alt="WhatsApp Image 2026-12-13 at 1 15 01 PM" src="https://github.com/user-attachments/assets/b34f4b39-a84c-4d26-84c7-f0725803b1d2" />
 
