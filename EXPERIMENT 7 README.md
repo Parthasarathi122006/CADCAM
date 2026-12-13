@@ -28,8 +28,9 @@ To create a 3D nozzle model using surface modelling techniques in CAD software b
 Thus, the nozzle surface model was successfully created using surface modelling techniques in CAD software.
 
 ## 5. GITHUB / GOOGLE DRIVE LINK
-**Drive Link:** [Paste your Google Drive link here]
+**Drive Link:** https://drive.google.com/file/d/11BnQGcXNUzVdfVHw2GNeFDDq2hsYEoaB/view?usp=sharing
 
 ## 6. OUTPUT IMAGE
-<img width="1600" height="831" alt="1f2d0795-1820-40e3-86df-c75e51502ad5" src="https://github.com/user-attachments/assets/5a213ba2-cc71-402c-836d-d4816aa5c35a" />
+<img width="1600" height="898" alt="WhatsApp Image 2026-12-13 at 1 15 00 PM" src="https://github.com/user-attachments/assets/c84b8672-a95b-477f-8955-4936ca82cf67" />
+
 
