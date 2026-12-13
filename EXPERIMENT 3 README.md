@@ -26,9 +26,10 @@ To create a 3D model using the Sweep Modelling feature in CAD software by moving
 Thus, the 3D model was successfully created using the Sweep Modelling feature.
 
 ## 5. GITHUB / GOOGLE DRIVE LINK
-**Drive Link:** 
+**Drive Link:** https://drive.google.com/file/d/1ADoFEaV2DLtgTwtATqcSPxuu4dhX1c2D/view?usp=sharing
 
 ## 6. OUTPUT IMAGE
-<img width="1600" height="825" alt="image" src="https://github.com/user-attachments/assets/a873f9ba-4980-48e9-9d9f-53511ebdba80" />
+<img width="1600" height="899" alt="WhatsApp Image 2026-12-13 at 1 14 59 PM (1)" src="https://github.com/user-attachments/assets/49e568aa-12ac-426d-80f7-bc93dae154cc" />
+
 
 
