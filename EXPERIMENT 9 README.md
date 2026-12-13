@@ -30,8 +30,8 @@ To perform a structural simulation of a cantilever beam using CAD/CAE software b
 Thus, the cantilever beam simulation was successfully performed, and the deformation and stress distribution were analysed under the applied load.
 
 ## 5. GITHUB / GOOGLE DRIVE LINK
-**Drive Link:** 
+**Drive Link:** https://drive.google.com/file/d/1PHIbkogBvmDtwv8g5J8Mfp3cA0v85xtx/view?usp=sharing
 
 ## 6. OUTPUT IMAGE
-<img width="1600" height="835" alt="image" src="https://github.com/user-attachments/assets/1a07b60b-940c-4f24-9542-105955405cb9" />
+<img width="1600" height="899" alt="WhatsApp Image 2026-12-13 at 1 15 01 PM (1)" src="https://github.com/user-attachments/assets/18d53a0b-24f9-408f-b91d-b653f40be759" />
 
