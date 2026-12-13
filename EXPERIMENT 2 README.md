@@ -25,9 +25,9 @@ To create a 3D shaft model using CAD software by sketching a 2D profile and appl
 Thus, the 3D shaft model was successfully created using the Shaft (Revolution) modelling feature.
 
 ## 5. GITHUB / GOOGLE DRIVE LINK
-**Drive Link:**
+**Drive Link:**https://drive.google.com/file/d/1kbrumew6ai8o4Q5_JIRn6hswC_U0wQtO/view?usp=sharing
 
-## 6. OUTPUT IMAGE<img width="1600" height="825" alt="image" src="https://github.com/user-attachments/assets/1e2357ba-884d-4e43-9942-7148c6bb5188" />
+## 6. OUTPUT IMAGE<img width="1600" height="899" alt="WhatsApp Image 2026-12-13 at 1 14 59 PM" src="https://github.com/user-attachments/assets/35a97d2f-aa75-4d18-8a1e-19ccf61fcc24" />
 
 
 
