@@ -31,8 +31,8 @@ To perform a structural simulation of a simply supported beam using CAD/CAE soft
 Thus, the simply supported beam simulation was successfully performed, and the deformation and stress distribution were analysed under the applied load.
 
 ## 5. GITHUB / GOOGLE DRIVE LINK
-**Drive Link:** 
+**Drive Link:** https://drive.google.com/file/d/1cw_LEBM341EYYbtGDOVCeiJ73o2Rd8el/view?usp=sharing
 
 ## 6. OUTPUT IMAGE
-<img width="1600" height="798" alt="image" src="https://github.com/user-attachments/assets/b3d5d46b-4dcc-4477-b3cf-023be406ed46" />
+<img width="1600" height="899" alt="WhatsApp Image 2026-12-13 at 1 15 01 PM (2)" src="https://github.com/user-attachments/assets/492b45ed-eb84-4794-8c3e-ba2272196e35" />
 
